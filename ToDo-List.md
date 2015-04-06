@@ -18,3 +18,17 @@ Sessão 1
 * Nova utilização do ME-Meter, agora o utilizador tem que voltar a especificar o seu nível emocional.
 * Mostrar texto de fecho de sessão
 * Mostrar vela acesa, o utilizador tem que carregar na vela para a apagar e assim terminar a sessão
+
+Sessão 2
+(Reutilizar, sempre que possível, lógica das sessões anteriores)
+* Interacção Vela
+* Interacção Me-meter (O utilizador tem que especificar o seu estado emocional)
+* Mostrar Texto de introdução ao Mindfulness exercise
+* Mindfullness exercice. Consiste em fazer play de um video (qq coisa parecida a isto: https://www.youtube.com/watch?v=QNmMH6tqiMc). Depois de visualizar o video, é pedido ao utilizador para relaxar (isto é medido com os sensores fisiológicos). Se o conseguir fazer com sucesso (ou se passar um determinado tempo), passa para a fase seguinte. Se o utilizador conseguir relaxar, ganha pontos adicionais que vão aparecer na I-Box.
+* Mostrar texto de Introdução ao BASICPH.
+* BASICPH. É dado ao utilizador um conjunto de cartas (pertencendo cada uma delas a uma das categorias do BASICPH). O utilizador deve atribuir cada carta à categoria certa, arrastando-a para junto da letra correspondente. Por cada carta classificada correctamente, o utilizador ganha pontos que são adicionados à sua I-Box.
+* Não me lembro, tenho que falar com o Nuno
+* Não me lembro, tenho que falar com o Nuno
+* Interacção Me-Meter
+* Mostrar texto de fecho de sessão
+* Mostrar vela acesa, o utilizador tem que carregar na vela para a apagar e assim terminar a sessão

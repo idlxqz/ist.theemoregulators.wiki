@@ -32,3 +32,17 @@ Sessão 2
 * Interacção Me-Meter
 * Mostrar texto de fecho de sessão
 * Mostrar vela acesa, o utilizador tem que carregar na vela para a apagar e assim terminar a sessão
+
+Sessão 4 (alterada)
+* Me-Meter (se remover-mos o me-meter da sessão 1, temos que colocar aqui a introdução ao me-meter).
+* Introdução ao exercício de Breathing Regulation
+* Exercício de Breathing Regulation (aqui aparece o avatar do utilizador na cena, onde executa as animações relacionadas com breathing regulation).
+* Introdução ao exercício de Active/Shaking Meditation
+* Parte 1 do exercício de Active/shaking Meditation, é tocada uma música, e o avatar do utililizador dança (usar as animações criadas para o efeito). Neste exercício usa-se o sensor de hearthbeat para detectar o batimento cardiaco do utilizador (deverá subir). 
+* Parte 2 do exercício de Active/shaking. Parecido ao anterior, mas em vez de dançar ao som de uma musica, o utilizador deverá abanar-se energicamente (o Avatar também tem uma animação própria para o efeito).
+* Introdução ao exercício de Progressive Muscle relaxation.
+* Parte 1 do Exercício de progressive muscle relaxation. O avatar apareçe fazendo uma animação de fechar uma bola imaginária na mão (não é preciso ter a bola para já). O utilizador deve fazer o mesmo. Vamos usar o sensor muscular para medir a tensão nos musculos da mão. No fim de contrair deverá relaxar.
+* Parte 2 do exercício de PMR. O utilizador deverá esticar os braços para a frente, depois para cima, depois relaxar. O Avatar deverá fazer o mesmo.
+* Parte 3 do exercício de PMR. O Utilizador deve imaginar que é um caracol e que aparece um perigo, o que faz o caracol recolher-se para dentro da sua casa. O utilizador deverá levantar os ombros às orelhas e encostar a orelha ao peito. O avatar faz o mesmo (existem animações para isso).
+* IBox: Inner sensations. O utilizador deve escolher uma cor para o fundo da IBox de acordo com cores que representem um estado de relaxamento. Apareçem vários borrões de tinta, ao escolher um a cor da Ibox deve mudar. 
+* Apagar a vela e fechar a sessão. 

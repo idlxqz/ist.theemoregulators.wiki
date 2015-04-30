@@ -35,14 +35,17 @@ Sessão 2
 
 Sessão 4 (alterada)
 * Me-Meter (se remover-mos o me-meter da sessão 1, temos que colocar aqui a introdução ao me-meter).
+* **(novo)** Introdução ao exercício de Facial Mindfulness
+* **(novo)** Exercício de Facial Mindfulness. É mostrada ao utilizador uma imagem da cara do avatar. O utilizador pode clicar em partes da cara (testa, sobrancelhas/olhos, bochecha esquerda, bochecha direita, boca), para indicar que partes da cara estão activas num determinado momento (as partes seleccionadas devem ficar avermelhadas). Ao clicar de novo voltam a ficar com a cor normal. É pedido ao utilziador para fazer expressões faciais à medida que vai seleccionando as áreas activa da cara. 
 * Introdução ao exercício de Breathing Regulation
-* Exercício de Breathing Regulation (aqui aparece o avatar do utilizador na cena, onde executa as animações relacionadas com breathing regulation).
+* Exercício de Breathing Regulation. Aqui aparece o avatar do utilizador na cena, com a animação breathing-exercise. Depois desta animação pode usar-se a animação idle_stationary que na realidade é uma animação de respirar relaxadamente. 
 * Introdução ao exercício de Active/Shaking Meditation
-* Parte 1 do exercício de Active/shaking Meditation, é tocada uma música, e o avatar do utililizador dança (usar as animações criadas para o efeito). Neste exercício usa-se o sensor de hearthbeat para detectar o batimento cardiaco do utilizador (deverá subir). 
-* Parte 2 do exercício de Active/shaking. Parecido ao anterior, mas em vez de dançar ao som de uma musica, o utilizador deverá abanar-se energicamente (o Avatar também tem uma animação própria para o efeito).
+* Parte 1 do exercício de Active/shaking Meditation, é tocada uma música, e o avatar do utililizador dança (usar as animações criadas para o efeito: dancing). Neste exercício usa-se o sensor de hearthbeat para detectar o batimento cardiaco do utilizador (deverá subir). 
+* Parte 2 do exercício de Active/shaking. Parecido ao anterior, mas em vez de dançar ao som de uma musica, o utilizador deverá abanar-se energicamente (o Avatar também tem uma animação própria para o efeito: shaking e shaking2, usar uma delas ou as duas animações).
 * Introdução ao exercício de Progressive Muscle relaxation.
-* Parte 1 do Exercício de progressive muscle relaxation. O avatar apareçe fazendo uma animação de fechar uma bola imaginária na mão (não é preciso ter a bola para já). O utilizador deve fazer o mesmo. Vamos usar o sensor muscular para medir a tensão nos musculos da mão. No fim de contrair deverá relaxar.
-* Parte 2 do exercício de PMR. O utilizador deverá esticar os braços para a frente, depois para cima, depois relaxar. O Avatar deverá fazer o mesmo.
-* Parte 3 do exercício de PMR. O Utilizador deve imaginar que é um caracol e que aparece um perigo, o que faz o caracol recolher-se para dentro da sua casa. O utilizador deverá levantar os ombros às orelhas e encostar a orelha ao peito. O avatar faz o mesmo (existem animações para isso).
+* Parte 1 do Exercício de progressive muscle relaxation. O avatar apareçe fazendo uma animação de fechar uma bola imaginária na mão (animação: squeezing_ball_with_one_hand) (não é preciso ter a bola para já). O utilizador deve fazer o mesmo. Vamos usar o sensor muscular para medir a tensão nos musculos da mão. No fim de contrair deverá relaxar.
+* Parte 2 do exercício de PMR. O utilizador deverá esticar os braços para a frente, depois para cima, depois relaxar. O Avatar deverá fazer o mesmo (animação: streaching_exercise).
+* Parte 3 do exercício de PMR. O Utilizador deve imaginar que é um caracol e que aparece um perigo, o que faz o caracol recolher-se para dentro da sua casa. O utilizador deverá levantar os ombros às orelhas e encostar a orelha ao peito. O avatar faz o mesmo (animação: snail_exercice). **Colocar a imagem do caracol por cima do background**.
+* **(novo)** Parte 4 do exercício de PMR. O utilizador deve-se imaginar na praia e como se estivesse a fazer força e afundar os pés na areia (animação: sand_exercise). 
 * IBox: Inner sensations. O utilizador deve escolher uma cor para o fundo da IBox de acordo com cores que representem um estado de relaxamento. Apareçem vários borrões de tinta, ao escolher um a cor da Ibox deve mudar. 
 * Apagar a vela e fechar a sessão. 
